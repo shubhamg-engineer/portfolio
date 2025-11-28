@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SHUBHAM G. | MECHA PORTFOLIO</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-circle" id="cursor-circle"></div>
+
+  <div class="noise-overlay"></div>
+
+  <section id="landing-screen">
+    <div class="bg-elements">
+      <div class="circuit-lines"></div>
+      <div class="floating-particles"></div>
+    </div>
+
+    <img src="assets/eagle-logo.png" class="top-logo" alt="Eagle Logo" />
+
+    <div class="assistant-bot">
+      <img src="assets/commander.png" class="bot-avatar" alt="Commander" />
+      <div class="speech-bubble">
+        <div class="bubble-text" id="typewriter-text"></div>
+      </div>
+    </div>
+
+    <div class="center-stage">
+      <h1 class="main-title glitch" data-text="SHUBHAMG.ENGINEER">SHUBHAMG.ENGINEER</h1>
+      <div class="datetime-display">
+        <div class="date">SYSTEM READY</div>
+        <div class="time" id="current-time">00:00:00</div>
+      </div>
+      
+      <button class="enter-portfolio-btn" id="enter-btn">
+        <span class="btn-text">INITIALIZE SYSTEM</span>
+        <div class="btn-borders"></div>
+      </button>
+    </div>
+  </section>
+
+
+  <section id="dashboard-ui" style="display: none;">
+    
+    <div class="parallax-bg" id="space-bg"></div>
+    <div class="stars-overlay"></div>
+
+    <div class="hud-layer">
+      <div class="hud-corner top-left"></div>
+      <div class="hud-corner top-right"></div>
+      <div class="hud-corner bottom-left"></div>
+      <div class="hud-corner bottom-right"></div>
+      <div class="hud-text top">ORBITAL STATION: BENGALURU</div>
+      <div class="hud-text bottom">STATUS: ONLINE // BATT: 100%</div>
+    </div>
+
+    <nav class="side-nav">
+      <div class="nav-logo">SG</div>
+      <ul class="nav-menu">
+        <li><a href="#profile" class="nav-link active" title="Pilot Bio"><i class="fas fa-user-astronaut"></i></a></li>
+        <li><a href="#experience" class="nav-link" title="Experience"><i class="fas fa-briefcase"></i></a></li>
+        <li><a href="#missions" class="nav-link" title="Missions"><i class="fas fa-rocket"></i></a></li>
+        <li><a href="#arsenal" class="nav-link" title="Arsenal"><i class="fas fa-microchip"></i></a></li>
+        <li><a href="#contact" class="nav-link" title="Comms"><i class="fas fa-satellite-dish"></i></a></li>
+      </ul>
+    </nav>
+
+    <main class="dashboard-content">
+      
+      <section id="profile" class="content-section">
+        <div class="glass-panel tilt-card">
+          <div class="panel-badge">PILOT PROFILE</div>
+          <div class="profile-layout">
+            <div class="profile-text">
+              <h2 class="section-title">SHUBHAM GUPTA</h2>
+              <h3 class="highlight-text">"Find reality in fantasy"</h3>
+              <p>
+                <strong>Robotics & Automation Engineer</strong> graduating in 2025.
+                I combine systems engineering with AI to build things that move. 
+                From engineering Python automation at <strong>SVR Robotics</strong> to winning national AI hackathons.
+              </p>
+              <div class="bio-stats">
+                <div class="stat"><span>EXP</span> <strong>1+ Year</strong></div>
+                <div class="stat"><span>FOCUS</span> <strong>AI / ROS</strong></div>
+                <div class="stat"><span>LOC</span> <strong>India</strong></div>
+              </div>
+            </div>
+            <div class="profile-image-container">
+              <img src="assets/gundam.jpg" alt="Gundam Pilot" class="gundam-img">
+              <div class="scanner-line"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="content-section">
+        <h2 class="section-header">COMBAT HISTORY</h2>
+        <div class="timeline">
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content tilt-card-small">
+              <span class="date">07/2024 - 08/2024</span>
+              <h3>ROBOTICS INTERN</h3>
+              <h4>SVR Robotics, Pune</h4>
+              <ul class="job-details">
+                <li><i class="fas fa-check"></i> Engineered Python/Fusion 360 automation components.</li>
+                <li><i class="fas fa-check"></i> Reduced inspection time by <strong>20%</strong> through optimization.</li>
+                <li><i class="fas fa-check"></i> Collaborated with cross-functional teams to integrate systems ahead of schedule.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content tilt-card-small">
+              <span class="date">2021 - 2025</span>
+              <h3>B.TECH: ROBOTICS & AUTOMATION</h3>
+              <h4>Reva University, Bangalore</h4>
+              <ul class="job-details">
+                <li><i class="fas fa-check"></i> CGPA: 7.99/10</li>
+                <li><i class="fas fa-check"></i> Key Courses: Embedded Systems, Industrial Automation.</li>
+                <li><i class="fas fa-check"></i> Finalist: FutureTech Showcase (IIT Delhi).</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="missions" class="content-section">
+        <h2 class="section-header">MISSION LOG</h2>
+        
+        <div class="mission-card">
+          <div class="mission-header">
+            <span class="id">OP-01</span>
+            <h3>AEROSPACE ANOMALY DETECTION</h3>
+          </div>
+          <p>Python/TensorFlow model achieving <strong>92% precision</strong>. Automated validation scripts created for robust testing.</p>
+          <div class="tech-stack">
+            <span>TensorFlow</span><span>Python</span><span>Data Analysis</span>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-header">
+            <span class="id">OP-02</span>
+            <h3>ARUCO NAVIGATION SYSTEM</h3>
+          </div>
+          <p>Optimized ROS system with <strong>95% localization accuracy</strong> using path planning algorithms on Linux environments.</p>
+          <div class="tech-stack">
+            <span>ROS</span><span>OpenCV</span><span>Linux</span>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-header">
+            <span class="id">OP-03</span>
+            <h3>MEDICINE DELIVERY ROBOT</h3>
+          </div>
+          <p>Autonomous ROS2 robot with SLAM and SQL logging. Improved delivery efficiency by <strong>30%</strong>.</p>
+          <div class="tech-stack">
+            <span>ROS2</span><span>SLAM</span><span>SQL</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="arsenal" class="content-section">
+        <h2 class="section-header">ARSENAL</h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <i class="fab fa-python"></i>
+            <h4>PYTHON</h4>
+            <div class="bar"><div class="fill" style="width: 95%"></div></div>
+          </div>
+          <div class="skill-box">
+            <i class="fas fa-robot"></i>
+            <h4>ROS / ROS2</h4>
+            <div class="bar"><div class="fill" style="width: 90%"></div></div>
+          </div>
+          <div class="skill-box">
+            <i class="fas fa-code"></i>
+            <h4>C++ / EMBEDDED</h4>
+            <div class="bar"><div class="fill" style="width: 80%"></div></div>
+          </div>
+          <div class="skill-box">
+            <i class="fas fa-eye"></i>
+            <h4>OPENCV / AI</h4>
+            <div class="bar"><div class="fill" style="width: 85%"></div></div>
+          </div>
+          <div class="skill-box">
+            <i class="fas fa-database"></i>
+            <h4>SQL / ORACLE</h4>
+            <div class="bar"><div class="fill" style="width: 75%"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="content-section footer-comms">
+        <div class="glass-panel text-center">
+          <h2>ESTABLISH UPLINK</h2>
+          <p>Ready to deploy deployable, intelligent technologies?</p>
+          <a href="mailto:shubhamg.engineer@gmail.com" class="cta-btn">SEND TRANSMISSION</a>
+          <div class="socials">
+            <a href="https://github.com/shubhamg-engineer" target="_blank">GITHUB</a> // 
+            <a href="https://linkedin.com/in/shubham-gupta-8360a8305" target="_blank">LINKEDIN</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
